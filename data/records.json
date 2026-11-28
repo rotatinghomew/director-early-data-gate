@@ -1,0 +1,232 @@
+{
+  "views": [
+    {
+      "from": 0,
+      "view": "act-a",
+      "cues": [
+        "rise",
+        "interlude"
+      ]
+    },
+    {
+      "from": 20,
+      "view": "act-b",
+      "cues": [
+        "lights",
+        "finale"
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "operator": "xi",
+      "role": "director",
+      "from": 0,
+      "until": 15,
+      "views": [
+        "act-a"
+      ]
+    },
+    {
+      "operator": "yu",
+      "role": "director",
+      "from": 15,
+      "until": 40,
+      "views": [
+        "act-a",
+        "act-b"
+      ]
+    },
+    {
+      "operator": "audience",
+      "role": "guest",
+      "from": 0,
+      "until": 40,
+      "views": []
+    }
+  ],
+  "sessions": [
+    {
+      "at": 1,
+      "ingress": "north",
+      "transport": "n1",
+      "handshake": "early",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": null
+    },
+    {
+      "at": 2,
+      "ingress": "south",
+      "transport": "s1",
+      "handshake": "early",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": null
+    },
+    {
+      "at": 5,
+      "ingress": "north",
+      "transport": "n1",
+      "handshake": "confirmed",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": "xi"
+    },
+    {
+      "at": 6,
+      "ingress": "south",
+      "transport": "s1",
+      "handshake": "confirmed",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": "xi"
+    },
+    {
+      "at": 14,
+      "ingress": "south",
+      "transport": "s9",
+      "handshake": "early",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": null
+    },
+    {
+      "at": 16,
+      "ingress": "south",
+      "transport": "s9",
+      "handshake": "confirmed",
+      "resumePeer": "prior-xi",
+      "verifiedOperator": "xi"
+    },
+    {
+      "at": 17,
+      "ingress": "north",
+      "transport": "n2",
+      "handshake": "confirmed",
+      "resumePeer": null,
+      "verifiedOperator": "yu"
+    }
+  ],
+  "requests": [
+    {
+      "at": 2,
+      "ingress": "north",
+      "transport": "n1",
+      "operation": "catalog",
+      "route": "list-public",
+      "view": "act-a",
+      "cue": null,
+      "requestPhaseHint": "early"
+    },
+    {
+      "at": 3,
+      "ingress": "south",
+      "transport": "s1",
+      "operation": "take-4",
+      "route": "take",
+      "view": "act-a",
+      "cue": "rise",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 6,
+      "ingress": "north",
+      "transport": "n1",
+      "operation": "take-4",
+      "route": "take",
+      "view": "act-a",
+      "cue": "rise",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 7,
+      "ingress": "south",
+      "transport": "s1",
+      "operation": "take-4",
+      "route": "take",
+      "view": "act-a",
+      "cue": "rise",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 8,
+      "ingress": "south",
+      "transport": "s1",
+      "operation": "take-4",
+      "route": "take",
+      "view": "act-a",
+      "cue": "interlude",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 14,
+      "ingress": "south",
+      "transport": "s9",
+      "operation": "take-5",
+      "route": "take",
+      "view": "act-a",
+      "cue": "interlude",
+      "requestPhaseHint": "early"
+    },
+    {
+      "at": 16,
+      "ingress": "south",
+      "transport": "s9",
+      "operation": "take-5",
+      "route": "take",
+      "view": "act-a",
+      "cue": "interlude",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 19,
+      "ingress": "north",
+      "transport": "n2",
+      "operation": "take-7",
+      "route": "take",
+      "view": "act-a",
+      "cue": "interlude",
+      "requestPhaseHint": "confirmed"
+    },
+    {
+      "at": 21,
+      "ingress": "north",
+      "transport": "n2",
+      "operation": "take-8",
+      "route": "take",
+      "view": "act-b",
+      "cue": "finale",
+      "requestPhaseHint": "confirmed"
+    }
+  ],
+  "stageObservations": [
+    {
+      "operation": "take-4",
+      "operator": "xi",
+      "view": "act-a",
+      "action": "received",
+      "loggedAt": 7,
+      "confirmAt": 9
+    },
+    {
+      "operation": "take-4",
+      "operator": "xi",
+      "view": "act-a",
+      "action": "applied",
+      "loggedAt": 9,
+      "confirmAt": 26
+    },
+    {
+      "operation": "take-7",
+      "operator": "yu",
+      "view": "act-a",
+      "action": "received",
+      "loggedAt": 19,
+      "confirmAt": 23
+    },
+    {
+      "operation": "take-8",
+      "operator": "yu",
+      "view": "act-b",
+      "action": "received",
+      "loggedAt": 21,
+      "confirmAt": null
+    }
+  ]
+}
